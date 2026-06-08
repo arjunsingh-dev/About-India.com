@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India - Incredible Nation</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+        header {
+            background: #ff9933;
+            color: white;
+            padding: 15px 0;
+        }
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+        .hero {
+            background: url('https://upload.wikimedia.org/wikipedia/commons/d/da/Taj-Mahal.jpg') no-repeat center/cover;
+            height: 90vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            background: rgba(0,0,0,0.5);
+            padding: 20px;
+        }
+        section {
+            padding: 40px;
+        }
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        footer {
+            background: #138808;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #138808;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>Incredible India</h2>
+        <div>
+            <a href="#about">About</a>
+            <a href="#culture">Culture</a>
+            <a href="#tourism">Tourism</a>
+            <a href="#economy">Economy</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Welcome to India - Land of Diversity</h1>
+</div>
+
+<section id="about">
+    <div class="container">
+        <h2>About India</h2>
+        <p>
+            India is one of the oldest civilizations in the world, known for its rich cultural heritage,
+            diverse traditions, and rapid economic growth. Located in South Asia, India is the seventh-largest
+            country by land area and the most populous democracy in the world.
+        </p>
+        <p>
+            From the Himalayas in the north to the Indian Ocean in the south, India offers a wide variety of
+            landscapes, climates, and cultures.
+        </p>
+    </div>
+</section>
+
+<section id="culture" style="background:#f9f9f9;">
+    <div class="container">
+        <h2>Culture & Traditions</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Festivals</h3>
+                <p>India celebrates numerous festivals like Diwali, Holi, Eid, and Christmas with great enthusiasm.</p>
+            </div>
+            <div class="card">
+                <h3>Languages</h3>
+                <p>India has over 22 official languages and hundreds of dialects spoken across the country.</p>
+            </div>
+            <div class="card">
+                <h3>Food</h3>
+                <p>Indian cuisine is famous worldwide for its spices, flavors, and regional diversity.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="tourism">
+    <div class="container">
+        <h2>Tourism Highlights</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Taj Mahal</h3>
+                <p>A UNESCO World Heritage Site and symbol of love located in Agra.</p>
+            </div>
+            <div class="card">
+                <h3>Kerala Backwaters</h3>
+                <p>Known for its serene houseboats and lush greenery.</p>
+            </div>
+            <div class="card">
+                <h3>Jaipur</h3>
+                <p>The Pink City famous for its forts and royal heritage.</p>
+            </div>
+            <div class="card">
+                <h3>Goa</h3>
+                <p>Popular for its beaches, nightlife, and Portuguese heritage.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="economy" style="background:#f9f9f9;">
+    <div class="container">
+        <h2>Economy</h2>
+        <p>
+            India is one of the fastest-growing major economies in the world. Key sectors include
+            information technology, agriculture, manufacturing, and services.
+        </p>
+        <p>
+            With a large young population and increasing digital adoption, India continues to emerge
+            as a global economic powerhouse.
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <form>
+            <label>Name</label><br>
+            <input type="text" style="width:100%; padding:10px;"><br><br>
+            <label>Email</label><br>
+            <input type="email" style="width:100%; padding:10px;"><br><br>
+            <label>Message</label><br>
+            <textarea style="width:100%; padding:10px;"></textarea><br><br>
+            <button class="btn">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Incredible India | Designed for Educational Purposes</p>
+</footer>
+
+</body>
+</html>
